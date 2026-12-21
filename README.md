@@ -39,7 +39,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Screenshots
 
-<img src="screenshots/01-bakery-interior-hearth.jpg" alt="Lantern & Loaf: bakery interior hearth" width="49%"> <img src="screenshots/02-serving-customers-at-the-counter.jpg" alt="Lantern & Loaf: serving customers at the counter" width="49%"> <img src="screenshots/03-baking-decorating-bramble-tart.jpg" alt="Lantern & Loaf: baking decorating bramble tart" width="49%"> <img src="screenshots/04-market-square.jpg" alt="Lantern & Loaf: market square" width="49%"> <img src="screenshots/05-winter-snow-on-lantern-lane.jpg" alt="Lantern & Loaf: winter snow on lantern lane" width="49%">
+<img src="screenshots/01-bakery-interior-hearth.jpg" alt="Lantern & Loaf: bakery interior hearth" width="49%"> <img src="screenshots/02-serving-customers-at-the-counter.jpg" alt="Lantern & Loaf: serving customers at the counter" width="49%"> <img src="screenshots/03-baking-decorating-bramble-tart.jpg" alt="Lantern & Loaf: baking decorating bramble tart" width="49%"> <img src="screenshots/04-market-square.jpg" alt="Lantern & Loaf: market square" width="49%"> <img src="screenshots/05-winter-snow-on-lantern-lane.jpg" alt="Lantern & Loaf: winter snow on lantern lane" width="49%"> <img src="screenshots/06-lantern-tide-festival-evening.jpg" alt="Lantern & Loaf: lantern tide festival evening" width="49%">
 
 <img src="screenshots/lantern-and-loaf-gameplay-1.gif" alt="Lantern & Loaf gameplay clip 1" width="49%"> <img src="screenshots/lantern-and-loaf-gameplay-2.gif" alt="Lantern & Loaf gameplay clip 2" width="49%">
 
