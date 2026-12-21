@@ -1,0 +1,29 @@
+# Keeps the release details in README.md (version, downloads, checksums, history) in step with
+# boseit-dev/boseit-builds. Copied unchanged into each public repo by tools/github/profile.mjs.
+# GitHub pauses scheduled runs after 60 days without repository activity; "Run workflow" restarts them.
+name: Sync release info
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  release:
+    types: [published, edited, deleted]
+permissions:
+  contents: write
+concurrency: sync-release-info
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/sync-readme.mjs README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name boseit-dev
+          git config user.email 332429023+boseit-dev@users.noreply.github.com
+          git commit -am "Update release details in README"
+          git push
