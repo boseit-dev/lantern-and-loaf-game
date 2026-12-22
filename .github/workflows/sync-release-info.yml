@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # a release event would otherwise check out the tag, which can't be pushed to
       - run: node .github/sync-readme.mjs README.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
